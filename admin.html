@@ -42,7 +42,6 @@ function ligne(){
 $("#plus").onclick = ligne;
 ligne();
 
-// réduit la photo avant l'envoi
 async function reduire(fichier){
   const img = await createImageBitmap(fichier);
   const r = Math.min(1, 900 / Math.max(img.width, img.height));
@@ -62,7 +61,8 @@ async function lister(){
     d.querySelector("span").textContent = p.nom;
     d.querySelector("button").onclick = async () => {
       if (!confirm("Supprimer ce produit ?")) return;
-      await db.from("produits").delete().eq("id", p.id);
+      const {error} = await db.from("produits").delete().eq("id", p.id);
+      if (error) alert("Erreur : " + error.message);
       lister();
     };
     $("#liste").appendChild(d);
