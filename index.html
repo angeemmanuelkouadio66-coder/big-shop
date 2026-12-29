@@ -9,28 +9,29 @@
 <body>
 <header>
   <a class="logo" href="index.html">BIG SHOP</a>
-  <nav><a href="#collection">Collection</a><a href="panier.html">Panier (<span id="compteur">0</span>)</a></nav>
+  <nav>
+    <button id="favoris" class="icone" aria-label="Favoris"><svg viewBox="0 0 24 24"><path d="M12 21C5 15 3 12 3 8.5a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1C21 12 19 15 12 21z"/></svg><span id="nbfav">0</span></button>
+    <a class="icone" href="panier.html" aria-label="Panier"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="compteur">0</span></a>
+  </nav>
 </header>
-
 <section class="hero">
   <h1 class="anim">Le sac qui complète votre style.</h1>
-  <p class="anim">Choisissez votre couleur, commandez en quelques minutes et payez à la réception.</p>
+  <p class="anim">Choisissez votre couleur, commandez et payez à la réception.</p>
   <a class="btn anim" href="#collection">Voir la collection</a>
 </section>
-
 <section id="collection">
   <h2 class="anim">La collection</h2>
   <div id="produits"></div>
 </section>
-
 <section class="etapes">
   <h2 class="anim">Commander, c'est simple</h2>
   <div class="anim"><b>1. Choisissez</b><p>Le modèle et la couleur.</p></div>
   <div class="anim"><b>2. Remplissez</b><p>Vos informations et votre commune.</p></div>
   <div class="anim"><b>3. Recevez</b><p>Nous confirmons, livrons, puis vous payez.</p></div>
 </section>
-
 <footer>© Big Shop · Abidjan, Côte d'Ivoire</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4"></script>
+<script src="config.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
