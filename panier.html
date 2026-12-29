@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon panier — Big Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">BIG SHOP</a>
+  <nav><a href="index.html">Boutique</a><span>Panier (<span id="compteur">0</span>)</span></nav>
+</header>
+<section>
+  <h2 class="anim">Mon panier</h2>
+  <div id="lignes"></div>
+  <p><b>Total : <span id="total"></span></b><br>Frais de livraison confirmés par téléphone.</p>
+  <form id="commande">
+    <label>Nom et prénom <input name="nom" required></label>
+    <label>Téléphone <input name="tel" type="tel" placeholder="07 00 00 00 00" required></label>
+    <label>Commune <select name="commune" id="commune" required><option value="">Choisir…</option></select></label>
+    <label>Quartier et repère <textarea name="repere" required></textarea></label>
+    <label>Paiement à la réception
+      <select name="paiement"><option>Espèces</option><option>Wave</option><option>Orange Money</option><option>MTN MoMo</option></select>
+    </label>
+    <button class="btn">Commander sur WhatsApp</button>
+  </form>
+</section>
+<script src="app.js"></script>
+</body>
+</html>
