@@ -8,8 +8,9 @@
 </head>
 <body>
 <header>
-  <a class="logo" href="index.html">BIG SHOP</a>
-  <nav><a href="index.html">Boutique</a><span>Panier (<span id="compteur">0</span>)</span></nav>
+  <a class="icone" href="index.html" aria-label="Retour"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+  <span class="logo">BIG SHOP</span>
+  <span class="icone"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="compteur">0</span></span>
 </header>
 <section>
   <h2 class="anim">Mon panier</h2>
@@ -26,6 +27,8 @@
     <button class="btn">Commander sur WhatsApp</button>
   </form>
 </section>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4"></script>
+<script src="config.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
